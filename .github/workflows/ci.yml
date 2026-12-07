@@ -18,6 +18,12 @@ jobs:
           username: ${{ vars.DOCKER_USERNAME }}
           password: ${{ secrets.DOCKER_PASSWORD }}
 
+      -  name: Docker Build and Push
+         uses: docker/build-push-action@v7
+         with:
+           push:true
+           tags:${{ vars.DOCKER_USERNAME }}/devboard-fe-master:latest 
+
   
         
   
