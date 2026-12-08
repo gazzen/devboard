@@ -49,9 +49,6 @@ jobs:
           push: true
           tags: ${{ vars.DOCKERHUB_USERNAME }}/devboard-frontend:latest
                 
-
-
-  #  backend:
    backend:
     runs-on: ubuntu-latest
     steps:
@@ -83,7 +80,6 @@ jobs:
         with:
           username: ${{ vars.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
-
 
 
       - name: Docker Build and Push
